@@ -11,6 +11,7 @@
  * 封面为 AES-128-CBC 密文（key/iv 与客户端一致），经宿主原生 aes-cbc 变换解密。
  * 播放地址来自 POST /api/videos/{id}/episodes/{ep}/playback（streams.main/hevc），
  * 主接口不支持或成功响应无可识别地址时，回退旧接口 GET /api/videos/{id}/play。
+ https://nju.dfyywnzli.cc/
  */
 
 export const meta = {
@@ -28,7 +29,8 @@ export const meta = {
 };
 
 
-const MAIN = 'https://huangguoai.com';
+//const MAIN = 'https://huangguoai.com';
+const MAIN = 'https://nju.dfyywnzli.cc/';
 const MAIN_HOST = 'huangguoai.com';
 const PUBLISH_PAGES = ['https://huangguoai.pages.dev/', 'https://huang-guo.pages.dev/'];
 const MIRROR_MAX = 60;                 // 线路总数上限（含主站）
