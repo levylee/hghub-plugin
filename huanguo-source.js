@@ -17,7 +17,7 @@
 export const meta = {
   id: 'hghub.huangguo',
   name: '黄果短剧',
-  version: '1.0.1',
+  version: '1.1.1',
   protocol: 1,
   kind: 'source',
   mature: true,
